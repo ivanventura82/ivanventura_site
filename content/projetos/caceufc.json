@@ -41,6 +41,10 @@
   "title": "CACE UFC",
   "detalhes": [
     {
+      "titulo": "Prêmio",
+      "valor": "1º lugar em concurso nacional"
+    },
+    {
       "titulo": "Coordenação",
       "valor": "Carlos Alcalde"
     },
@@ -55,10 +59,6 @@
     {
       "titulo": "Colaboração",
       "valor": "Daniel Carvalho"
-    },
-    {
-      "titulo": "Prêmio",
-      "valor": "1º lugar em concurso nacional"
     }
   ],
   "datahash": "caceufc",
